@@ -1,142 +1,721 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Krupakar Pujari | Backend Developer</title>
+
+  <meta name="description"
+    content="Krupakar Pujari - Computer Science undergraduate,
+    AI/ML enthusiast and Python Developer. Explore my projects,
+    skills, experience and achievements." />
+
+  <title>Krupakar Pujari | AI/ML & Python Developer</title>
+
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
+
 <body>
 
-  <!-- Navbar -->
-  <nav>
-    <h2 class="logo">KP</h2>
-    <ul>
-      <li><a href="#home">Home</a></li>
+  <!-- ================= NAVBAR ================= -->
+
+  <nav class="navbar">
+    <a href="#home" class="logo">KP<span>.</span></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li>
-        <a href="assets/KRUPAKAR_PUJARI.pdf" target="_blank" download>
-          Resume
-        </a>
-      </li>
+      <li><a href="#achievements">Achievements</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <button id="themeToggle">🌙</button>
+
+    <div class="nav-actions">
+      <button id="themeToggle" aria-label="Switch theme">☀️</button>
+
+      <button id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-controls="navLinks"
+        aria-expanded="false">
+        ☰
+      </button>
+    </div>
   </nav>
 
-  <!-- Home -->
-  <section id="home" class="section home">
-    <h1>KRUPAKAR PUJARI</h1>
-    <h3>Backend Developer</h3>
-    <p>
-      I am a backend developer passionate about building scalable web applications
-      using Node.js, MongoDB, and Python with the Django framework.
-    </p>
+  <main>
 
-    <div class="buttons">
-      <a href="#projects" class="btn">View Projects</a>
-      <a href="#contact" class="btn outline">Contact Me</a>
-      <a href="/assets/KRUPAKAR_PUJARI.pdf"
-         class="btn outline resume"
-         target="_blank"
-         download>
-         Resume
-      </a>
-    </div>
-  </section>
+    <!-- ================= HOME ================= -->
 
-  <!-- About -->
-  <section id="about" class="section">
-    <h2>About Me</h2>
-    <p>
-      I specialize in backend development and enjoy solving real-world problems
-      through clean and efficient server-side solutions. I have experience
-      working with REST APIs, databases, and full-stack applications.
-    </p>
-  </section>
+    <section id="home" class="section home">
 
-  <!-- Skills -->
-  <section id="skills" class="section">
-    <h2>Skills</h2>
+      <div class="hero-content">
 
-    <div class="skills-container">
-      <div class="skill-box">
-        <h3>Languages</h3>
-        <ul>
-          <li>Python</li>
-          <li>Java</li>
-          <li>C</li>
+        <span class="eyebrow">WELCOME TO MY PORTFOLIO</span>
+
+        <h1>Hi, I'm <span>Krupakar Pujari</span></h1>
+
+        <h2 class="hero-role">
+          <span id="typingText">AI/ML Enthusiast</span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </h2>
+
+        <p class="hero-description">
+          Computer Science undergraduate passionate about Artificial
+          Intelligence, Machine Learning, Python development and building
+          intelligent solutions for real-world problems.
+        </p>
+
+        <div class="buttons">
+          <a href="#projects" class="btn">Explore Projects</a>
+
+          <a href="assets/KRUPAKAR.pdf"
+            class="btn outline" download>
+            Download Resume ↓
+          </a>
+
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+
+          <a href="https://github.com/23R01A05BM"
+            target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+
+          <a href="https://www.linkedin.com/in/krupakar-pujari-13734b314/"
+            target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+
+          <a href="https://leetcode.com/u/23R01A05BM/"
+            target="_blank" rel="noopener noreferrer">
+            LeetCode ↗
+          </a>
+
+        </div>
+
+        <div class="stats-container">
+
+          <div class="stat-card">
+            <h3>500+</h3>
+            <p>DSA Problems</p>
+          </div>
+
+          <div class="stat-card">
+            <h3>100+</h3>
+            <p>Days of Coding</p>
+          </div>
+
+          <div class="stat-card">
+            <h3>7.83</h3>
+            <p>Academic CGPA</p>
+          </div>
+
+          <div class="stat-card">
+            <h3>4</h3>
+            <p>Featured Projects</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="section reveal">
+
+      <div class="section-heading">
+        <span class="eyebrow">GET TO KNOW ME</span>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="card about-content">
+
+          <h3>Building intelligent solutions through technology.</h3>
+
+          <p>
+            I am a Computer Science and Engineering undergraduate at
+            CMR Institute of Technology, Hyderabad, with a strong
+            foundation in Artificial Intelligence, Machine Learning,
+            Python development, and Data Structures and Algorithms.
+          </p>
+
+          <p>
+            My experience includes predictive modeling, data preprocessing,
+            feature engineering, semantic search, information retrieval,
+            REST API development, and full-stack web applications.
+          </p>
+
+          <p>
+            I am particularly interested in Large Language Models (LLMs),
+            Agentic AI, intelligent automation, and developing AI-powered
+            applications that solve practical problems.
+          </p>
+
+        </div>
+
+        <div class="card personal-info">
+
+          <h3>Personal Information</h3>
+
+          <div class="info-row">
+            <span>Name</span>
+            <strong>Krupakar Pujari</strong>
+          </div>
+
+          <div class="info-row">
+            <span>Degree</span>
+            <strong>B.Tech - CSE</strong>
+          </div>
+
+          <div class="info-row">
+            <span>College</span>
+            <strong>CMRIT, Hyderabad</strong>
+          </div>
+
+          <div class="info-row">
+            <span>CGPA</span>
+            <strong>7.83 / 10</strong>
+          </div>
+
+          <div class="info-row">
+            <span>Interests</span>
+            <strong>AI, ML, Python, DSA</strong>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills" class="section reveal">
+
+      <div class="section-heading">
+        <span class="eyebrow">MY TECHNICAL TOOLKIT</span>
+        <h2>Technical Skills</h2>
+        <p>Technologies and tools I work with.</p>
+      </div>
+
+      <div class="skills-container">
+
+        <div class="skill-box card">
+          <span class="skill-number">01</span>
+          <h3>Programming</h3>
+          <div class="tags">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-box card">
+          <span class="skill-number">02</span>
+          <h3>Artificial Intelligence & ML</h3>
+          <div class="tags">
+            <span>Regression</span>
+            <span>Classification</span>
+            <span>LLMs</span>
+            <span>Prompt Engineering</span>
+            <span>Semantic Search</span>
+          </div>
+        </div>
+
+        <div class="skill-box card">
+          <span class="skill-number">03</span>
+          <h3>Python Libraries</h3>
+          <div class="tags">
+            <span>Scikit-learn</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Matplotlib</span>
+          </div>
+        </div>
+
+        <div class="skill-box card">
+          <span class="skill-number">04</span>
+          <h3>Frameworks & APIs</h3>
+          <div class="tags">
+            <span>Django</span>
+            <span>FastAPI</span>
+            <span>React.js</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-box card">
+          <span class="skill-number">05</span>
+          <h3>Databases</h3>
+          <div class="tags">
+            <span>MySQL</span>
+            <span>MongoDB</span>
+            <span>SQLite</span>
+            <span>ChromaDB</span>
+          </div>
+        </div>
+
+        <div class="skill-box card">
+          <span class="skill-number">06</span>
+          <h3>Tools & Core CS</h3>
+          <div class="tags">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Jupyter Notebook</span>
+            <span>DSA</span>
+            <span>DBMS</span>
+            <span>Operating Systems</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+
+    <section id="experience" class="section reveal">
+
+      <div class="section-heading">
+        <span class="eyebrow">PROFESSIONAL JOURNEY</span>
+        <h2>Experience</h2>
+      </div>
+
+      <div class="experience-card card">
+
+        <div class="card-header">
+          <div>
+            <h3>Data Science Intern</h3>
+            <p class="accent-text">LearnFlu</p>
+          </div>
+
+          <span class="date">Aug 2025 - Nov 2025</span>
+        </div>
+
+        <ul class="detail-list">
+
+          <li>
+            Processed and analyzed real-world datasets using
+            Python, Pandas, and NumPy.
+          </li>
+
+          <li>
+            Built and evaluated machine learning models using
+            Scikit-learn and feature engineering techniques.
+          </li>
+
+          <li>
+            Developed end-to-end ML workflows including preprocessing,
+            training, validation, and model evaluation.
+          </li>
+
+          <li>
+            Contributed to debugging, documentation, and
+            workflow optimization.
+          </li>
+
         </ul>
+
+        <div class="tags">
+          <span>Python</span>
+          <span>Machine Learning</span>
+          <span>Data Analysis</span>
+          <span>Scikit-learn</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section id="projects" class="section reveal">
+
+      <div class="section-heading">
+        <span class="eyebrow">WHAT I HAVE BUILT</span>
+        <h2>Featured Projects</h2>
+        <p>A collection of my AI/ML and software development projects.</p>
       </div>
 
-      <div class="skill-box">
-        <h3>Backend / Web</h3>
-        <ul>
-          <li>Node.js</li>
-          <li>Express.js</li>
-          <li>Django</li>
-          <li>REST APIs</li>
-        </ul>
+      <div class="project-grid">
+
+        <!-- Major Project -->
+
+        <article class="project-card card featured">
+
+          <div class="project-top">
+            <span class="project-category">AI / INFORMATION RETRIEVAL</span>
+            <span class="badge">Major Project</span>
+          </div>
+
+          <h3>VSearch</h3>
+
+          <h4>AI-Powered Code & Knowledge Retrieval Engine</h4>
+
+          <p>
+            An intelligent hybrid search engine designed for source
+            code retrieval, codebase understanding, and dependency analysis.
+          </p>
+
+          <ul class="detail-list">
+
+            <li>
+              Combines semantic vector search and BM25 keyword search
+              using Reciprocal Rank Fusion (RRF).
+            </li>
+
+            <li>
+              Uses Abstract Syntax Tree (AST) analysis and knowledge
+              graphs for dependency exploration and impact analysis.
+            </li>
+
+            <li>
+              Provides FastAPI REST APIs and an interactive React
+              interface for intelligent code search.
+            </li>
+
+          </ul>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>React.js</span>
+            <span>ChromaDB</span>
+            <span>SQLite</span>
+            <span>BM25</span>
+            <span>Vector Search</span>
+            <span>Knowledge Graphs</span>
+          </div>
+
+        </article>
+
+        <!-- Population Prediction -->
+
+        <article class="project-card card">
+
+          <div class="project-top">
+            <span class="project-category">MACHINE LEARNING</span>
+          </div>
+
+          <h3>World Population Analysis & Prediction</h3>
+
+          <p>
+            A machine learning-based web application for analyzing
+            historical population trends and forecasting future growth.
+          </p>
+
+          <ul class="detail-list">
+
+            <li>
+              Implemented Linear Regression, Decision Tree,
+              and Random Forest Regressors.
+            </li>
+
+            <li>
+              Achieved approximately 97% reported prediction performance.
+            </li>
+
+            <li>
+              Integrated trained ML models with Django for interactive
+              analysis and population predictions.
+            </li>
+
+          </ul>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>Django</span>
+            <span>Scikit-learn</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Matplotlib</span>
+          </div>
+
+        </article>
+
+        <!-- DSA Code Vault -->
+
+        <article class="project-card card">
+
+          <div class="project-top">
+            <span class="project-category">FULL-STACK DEVELOPMENT</span>
+          </div>
+
+          <h3>DSA Code Vault</h3>
+
+          <p>
+            A full-stack platform for organizing and exploring
+            Data Structures and Algorithms problems and solutions.
+          </p>
+
+          <ul class="detail-list">
+            <li>Built REST APIs using Node.js and Express.js.</li>
+            <li>Integrated MongoDB for structured data storage.</li>
+            <li>Developed a responsive React interface.</li>
+          </ul>
+
+          <div class="tags">
+            <span>MongoDB</span>
+            <span>Express.js</span>
+            <span>React.js</span>
+            <span>Node.js</span>
+          </div>
+
+          <div class="project-links">
+
+            <a href="https://github.com/23R01A05BM/dsa-code-vault-crud"
+              target="_blank" rel="noopener noreferrer">
+              Source Code ↗
+            </a>
+
+            <a href="https://dsacodes.vercel.app/"
+              target="_blank" rel="noopener noreferrer">
+              Live Demo ↗
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- FoodForAll -->
+
+        <article class="project-card card">
+
+          <div class="project-top">
+            <span class="project-category">SOCIAL IMPACT</span>
+            <span class="badge">In Development</span>
+          </div>
+
+          <h3>FoodForAll</h3>
+
+          <p>
+            A social-impact platform connecting event organizers
+            with orphanages to reduce food wastage and support
+            communities in need.
+          </p>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>Django</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+
+    <section id="education" class="section reveal">
+
+      <div class="section-heading">
+        <span class="eyebrow">ACADEMIC BACKGROUND</span>
+        <h2>Education</h2>
       </div>
 
-      <div class="skill-box">
-        <h3>Databases & Tools</h3>
-        <ul>
-          <li>MongoDB</li>
-          <li>MySQL</li>
-          <li>Git</li>
-          <li>GitHub</li>
-        </ul>
+      <div class="education-container">
+
+        <div class="education-card card">
+
+          <div class="card-header">
+            <h3>CMR Institute of Technology</h3>
+            <span class="date">2023 - Present</span>
+          </div>
+
+          <p>B.Tech in Computer Science and Engineering</p>
+          <p class="muted">Hyderabad, Telangana</p>
+          <strong class="accent-text">CGPA: 7.83 / 10</strong>
+
+        </div>
+
+        <div class="education-card card">
+
+          <div class="card-header">
+            <h3>Vishwateja Junior College</h3>
+            <span class="date">2021 - 2023</span>
+          </div>
+
+          <p>Intermediate - MPC</p>
+          <p class="muted">Gajwel, Telangana</p>
+          <strong class="accent-text">Percentage: 98.2%</strong>
+
+        </div>
+
+        <div class="education-card card">
+
+          <div class="card-header">
+            <h3>Zilla Parishad High School</h3>
+            <span class="date">2020 - 2021</span>
+          </div>
+
+          <p>Secondary School Certificate (SSC)</p>
+          <p class="muted">Gajwel, Telangana</p>
+          <strong class="accent-text">Percentage: 100%</strong>
+
+        </div>
+
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Projects -->
-  <section id="projects" class="section">
-    <h2>Projects</h2>
+    <!-- ================= ACHIEVEMENTS ================= -->
 
-    <div class="project-card">
-      <h3>DSA Code Vault</h3>
-      <p>
-        A beginner-friendly platform to learn Data Structures and Algorithms
-        through viewing code implementations.
-      </p>
-      <p><strong>Tech:</strong> MERN Stack</p>
-      <div class="project-links">
-        <a href="https://github.com/23R01A05BM/dsa-code-vault-crud" target="_blank">GitHub</a>
-        <a href="https://dsacodes.vercel.app/" target="_blank">Live Demo</a>
+    <section id="achievements" class="section reveal">
+
+      <div class="section-heading">
+        <span class="eyebrow">CONTINUOUS LEARNING</span>
+        <h2>Certifications & Achievements</h2>
       </div>
-    </div>
 
-    <div class="project-card">
-      <h3>FoodForAll</h3>
-      <p>
-        A social-impact platform connecting event organizers with orphanages
-        to reduce food wastage.
-      </p>
-      <p><strong>Tech:</strong> Django, Python, HTML, CSS, JavaScript</p>
-      <span class="badge">In Development</span>
-    </div>
-  </section>
+      <div class="achievement-highlight card">
 
-  <!-- Contact -->
-  <section id="contact" class="section">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:krupakarpujari1510@gmail.com">krupakarpujari1510@gmail.com</a></p>
-    <p>GitHub: <a href="https://github.com/23R01A05BM" target="_blank">github.com/23R01A05BM</a></p>
-    <p>LinkedIn:
-      <a href="https://www.linkedin.com/in/krupakar-pujari-13734b314" target="_blank">
-        krupakar-pujari
-      </a>
-    </p>
-  </section>
+        <div>
+          <span class="eyebrow">PROBLEM SOLVING</span>
+          <h3>500+ DSA Problems Solved</h3>
+
+          <p>
+            Maintained 100+ days of consistent coding practice
+            on LeetCode, strengthening algorithmic thinking
+            and problem-solving skills.
+          </p>
+        </div>
+
+        <a href="https://leetcode.com/u/23R01A05BM/"
+          target="_blank" rel="noopener noreferrer"
+          class="btn outline">
+          View LeetCode ↗
+        </a>
+
+      </div>
+
+      <div class="cert-grid">
+
+        <div class="cert-card card">
+          <span class="eyebrow">SALESFORCE</span>
+          <h3>Certified Agentforce Specialist</h3>
+          <p class="muted">December 2025</p>
+        </div>
+
+        <div class="cert-card card">
+          <span class="eyebrow">RELIANCE FOUNDATION</span>
+          <h3>Python for Data Science</h3>
+          <p class="muted">January 2026</p>
+        </div>
+
+        <div class="cert-card card">
+          <span class="eyebrow">OFFICEMASTER</span>
+          <h3>Power BI Workshop</h3>
+          <p class="muted">September 2025</p>
+        </div>
+
+        <div class="cert-card card">
+          <span class="eyebrow">HACKERRANK</span>
+          <h3>Python (Basic) Skill Certification</h3>
+        </div>
+
+        <div class="cert-card card">
+          <span class="eyebrow">ARTIFICIAL INTELLIGENCE</span>
+          <h3>Advanced AI Certification</h3>
+          <p class="muted">Machine Learning and Deep Learning</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="section reveal">
+
+      <div class="section-heading">
+        <span class="eyebrow">LET'S CONNECT</span>
+        <h2>Get In Touch</h2>
+
+        <p>
+          Interested in AI/ML opportunities, internships,
+          software development, and collaborative projects.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <a class="contact-card card"
+          href="mailto:krupakarpujari1510@gmail.com">
+
+          <span class="contact-icon">✉</span>
+          <h3>Email</h3>
+          <p>krupakarpujari1510@gmail.com</p>
+
+        </a>
+
+        <a class="contact-card card"
+          href="https://github.com/23R01A05BM"
+          target="_blank" rel="noopener noreferrer">
+
+          <span class="contact-icon">GH</span>
+          <h3>GitHub</h3>
+          <p>23R01A05BM</p>
+
+        </a>
+
+        <a class="contact-card card"
+          href="https://www.linkedin.com/in/krupakar-pujari-13734b314/"
+          target="_blank" rel="noopener noreferrer">
+
+          <span class="contact-icon">in</span>
+          <h3>LinkedIn</h3>
+          <p>Krupakar Pujari</p>
+
+        </a>
+
+        <a class="contact-card card"
+          href="https://leetcode.com/u/23R01A05BM/"
+          target="_blank" rel="noopener noreferrer">
+
+          <span class="contact-icon">LC</span>
+          <h3>LeetCode</h3>
+          <p>Explore my coding profile</p>
+
+        </a>
+
+      </div>
+
+      <div class="contact-action">
+
+        <a href="mailto:krupakarpujari1510@gmail.com" class="btn">
+          Send Me an Email
+        </a>
+
+        <a href="assets/KRUPAKAR.pdf"
+          class="btn outline" download>
+          Download Resume
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
 
   <footer>
-    <p>© 2026 Krupakar Pujari. All Rights Reserved.</p>
+    <a href="#home" class="logo">KP<span>.</span></a>
+
+    <p>Designed & Developed by Krupakar Pujari</p>
+
+    <p>
+      © <span id="year">2026</span> Krupakar Pujari.
+      All Rights Reserved.
+    </p>
   </footer>
 
-  <script src="script.js"></script>
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
 </body>
 </html>
